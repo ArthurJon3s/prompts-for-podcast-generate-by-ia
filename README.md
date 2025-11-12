@@ -36,5 +36,5 @@ Utilizer uma esteira de prompts para gerar cada etapa do processo criativo.
 
 - Roteiro e capa gerado via chatgpt
 - Audio gerado pela elevenLabs
-- Capcut para tratar aúdio e adicionar sons de fundo# prompts-for-podcast-generate-by-ia
+- Filmora para tratar aúdio e adicionar sons de fundo # prompts-for-podcast-generate-by-ia
 Prompts for Chatgpt and ElevenLabs to create a AI Podcast
